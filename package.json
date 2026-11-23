@@ -15,10 +15,10 @@
   "devDependencies": {
     "esbuild": "~0.28",
     "eslint": "~10",
-    "eslint-plugin-obsidianmd": "~0.5",
+    "eslint-plugin-obsidianmd": "~0.6",
     "obsidian": "1.14.4",
     "tslib": "~2.9",
-    "typescript": "~5.9",
+    "typescript": "~7.0",
     "typescript-eslint": "~8.72"
   },
   "license": "MIT",
